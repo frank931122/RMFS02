@@ -1,0 +1,67 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Packaging/build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data/results
+
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.h5
+
+# Archives
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Gurobi
+*.lp
+*.mps
+*.sol
+*.ilp
+gurobi.lic
+gurobi.log
+pythonProject5/solution_exports/
+# Generated outputs (do not commit every run)
+pythonProject5/solution_samples/
+pythonProject5/solution_exports/
+pythonProject5/backup_with_timestamp/
+pythonProject5/timeline.csv
+bench_quick_*_runs.csv
+# keep baseline summaries
+!bench_baseline_*.json
+# quick-bench outputs (generated every run)
+pythonProject5/bench_quick_*_runs.csv
+pythonProject5/bench_quick_*_summary.json
+pythonProject5/bench_quick_*.log
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+*.swp
